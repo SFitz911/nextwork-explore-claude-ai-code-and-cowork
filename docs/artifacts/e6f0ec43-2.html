@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cloud Job Salaries Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+  body {{
+    font-family: Arial, sans-serif;
+  }}
+  .chart {{
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+  }}
+  .chart-title {{
+    margin-bottom: 20px;
+  }}
+  .chart-note {{
+    margin-bottom: 20px;
+  }}
+</style>
+</head>
+<body>
+<div class="chart">
+  <canvas id="barChart"></canvas>
+  <div class="chart-title">Cloud Job Salaries Bar Chart</div>
+  <div class="chart-note">The data is invented for demonstration purposes.</div>
+</div>
+<div class="chart">
+  <canvas id="doughnutChart"></canvas>
+  <div class="chart-title">Cloud Job Salaries Doughnut Chart</div>
+  <div class="chart-note">The data is invented for demonstration purposes.</div>
+</div>
+
+<script>
+  const barChart = new Chart(document.getElementById('barChart').getContext('2d'), {
+    type: 'bar',
+    data: {
+      labels: ['Support Engineer', 'Cloud Admin', 'DevOps Engineer', 'Solutions Architect', 'Security Engineer'],
+      datasets: [{
+        label: 'Salaries (USD)',
+        data: [68000, 85000, 112000, 138000, 121000],
+        backgroundColor: 'steelblue',
+        hoverBackgroundColor: 'darkblue'
+      }]
+    },
+    options: {
+      scales: {
+        yAxes: [{
+          ticks: {
+            beginAtZero: true
+          }
+        }]
+      }
+    }
+  });
+
+  const doughnutChart = new Chart(document.getElementById('doughnutChart').getContext('2d'), {
+    type: 'doughnut',
+    data: {
+      labels: ['Support Engineer', 'Cloud Admin', 'DevOps Engineer', 'Solutions Architect', 'Security Engineer'],
+      datasets: [{
+        data: [68000, 85000, 112000, 138000, 121000],
+        backgroundColor: 'steelblue'
+      }]
+    }
+  });
+</script>
+</body>
+</html>

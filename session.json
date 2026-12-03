@@ -1,0 +1,32 @@
+{
+ "title": "Three ways to work with one assistant (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "Chat: charts from a table"
+  },
+  {
+   "say": "Made-up average salaries (USD) for cloud jobs: support engineer 68k, cloud admin 85k, DevOps engineer 112k, solutions architect 138k, security engineer 121k. Make a self-contained HTML page with a horizontal bar chart drawn with inline SVG. One html code block."
+  },
+  {
+   "heading": "Coding: a local dashboard"
+  },
+  {
+   "say": "Now write a separate dashboard.html that uses Chart.js from a CDN to show the same numbers as a bar chart and a doughnut chart, with a heading and a note that the data is invented. One html code block."
+  },
+  {
+   "heading": "Desk work: organising files"
+  },
+  {
+   "say": "I have these files in a messy folder: salaries.csv, chart-old.png, chart-final.png, notes.txt, dashboard.html, dashboard (copy).html. Propose a folder layout and a short summary.md describing the project."
+  },
+  {
+   "heading": "When to use which"
+  },
+  {
+   "say": "Based on what we just did, write me a one-page cheat sheet: when I'd use plain chat, when a coding agent, when a desktop file helper. Three bullets each."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run.",
+ "artifacts": true
+}

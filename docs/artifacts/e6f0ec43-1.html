@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cloud Job Salaries Bar Chart</title>
+<style>
+  body {{
+    font-family: Arial, sans-serif;
+  }}
+  svg {{
+    width: 100%;
+    height: 400px;
+  }}
+  .bar {{
+    fill: steelblue;
+  }}
+  .bar:hover {{
+    fill: darkblue;
+  }}
+  .axis {{
+    font: 10px sans-serif;
+  }}
+  .axis path,
+  .axis line {{
+    fill: none;
+    stroke: #000;
+    shape-rendering: crispEdges;
+  }}
+</style>
+</head>
+<body>
+<svg>
+  <rect class="bar" x="10" y="50" width="100" height="30" />
+  <rect class="bar" x="120" y="50" width="100" height="30" />
+  <rect class="bar" x="230" y="50" width="100" height="30" />
+  <rect class="bar" x="340" y="50" width="100" height="30" />
+  <rect class="bar" x="450" y="50" width="100" height="30" />
+</svg>
+<svg>
+  <g class="axis" transform="translate(10, 20)">
+    <text x="0" y="10" dy=".35em" text-anchor="end">Support Engineer</text>
+    <text x="100" y="10" dy=".35em" text-anchor="end">Cloud Admin</text>
+    <text x="210" y="10" dy=".35em" text-anchor="end">DevOps Engineer</text>
+    <text x="320" y="10" dy=".35em" text-anchor="end">Solutions Architect</text>
+    <text x="430" y="10" dy=".35em" text-anchor="end">Security Engineer</text>
+  </g>
+</svg>
+</body>
+</html>

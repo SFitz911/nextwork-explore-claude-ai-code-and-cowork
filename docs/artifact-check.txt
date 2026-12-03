@@ -1,0 +1,2 @@
+e6f0ec43-1.html: errors=0 svg=2 canvas=0 drawn=0 tables=0 rows=0 selects=0 buttons=0 text=" Support Engineer Cloud Admin DevOps Engineer Solutions Architect Security Engineer"
+e6f0ec43-2.html: errors=1 [Invalid scale configuration for scale: yAxes] svg=0 canvas=2 drawn=2 tables=0 rows=0 selects=0 buttons=0 text="Cloud Job Salaries Bar Chart The data is invented for demonstration purposes. Cloud Job Salaries Doughnut Chart The data is invented for dem"
